@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeekNews 아침 다이제스트 주제 페이지</title>
+<style>
+  :root {
+    --bg: #eef1f6;
+    --card: #ffffff;
+    --ink: #1b2430;
+    --muted: #5b6779;
+    --line: #d7dce4;
+    --accent: #1d5fc4;
+    --tint: #eef1f6;
+    --tint-2: #f7f9fc;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 28px 16px 56px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    word-break: keep-all;
+    line-break: strict;
+  }
+
+  .wrap { max-width: 1080px; margin: 0 auto; }
+
+  .hero {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 6px solid var(--accent);
+    border-radius: 14px;
+    padding: 24px 24px 20px;
+  }
+
+  .kicker {
+    margin: 0 0 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+
+  .lead {
+    margin: 0;
+    font-size: 21px;
+    line-height: 1.55;
+    font-weight: 700;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 18px 0 0;
+  }
+
+  .stat {
+    background: var(--tint);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 11px 14px;
+  }
+
+  .stat .line {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+  }
+
+  .stat .idx {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--muted);
+  }
+
+  .stat .n {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--accent);
+  }
+
+  .stat .t {
+    display: block;
+    margin-top: 2px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .rule {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 18px 0 0;
+  }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+    align-items: start;
+  }
+
+  .sidebar .panel {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 18px 16px;
+  }
+
+  .panel h2 {
+    margin: 0 0 10px;
+    font-size: 17px;
+  }
+
+  .flow {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .flow .box {
+    fill: #ffffff;
+    stroke: #b9c1ce;
+    stroke-width: 1.5;
+  }
+
+  .flow .box.hl {
+    fill: var(--accent);
+    stroke: var(--accent);
+  }
+
+  .flow .box.hl + text.lbl,
+  .flow .box.hl + text.lbl-sub { fill: #ffffff; }
+
+  .flow text { font-family: inherit; }
+
+  .flow .lbl {
+    fill: #1b2430;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .flow .lbl-sub {
+    fill: #5b6779;
+    font-size: 11px;
+  }
+
+  .panel-note {
+    margin: 10px 0 0;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+
+  main { min-width: 0; }
+
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--ink);
+    border-radius: 14px;
+    padding: 18px 20px 20px;
+    margin-top: 16px;
+  }
+
+  section:first-child { margin-top: 0; }
+
+  h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 12px;
+    font-size: 19px;
+    line-height: 1.4;
+  }
+
+  h2 .num {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--tint);
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  p { margin: 0 0 10px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul { margin: 0; padding-left: 20px; }
+  li { margin: 0 0 6px; }
+  li:last-child { margin-bottom: 0; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 14.5px;
+  }
+
+  caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 13px;
+    color: var(--muted);
+    padding-bottom: 8px;
+  }
+
+  th, td {
+    border: 1px solid var(--line);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  thead th {
+    background: var(--tint-2);
+    color: #33405a;
+    font-size: 14px;
+  }
+
+  tbody th {
+    width: 24%;
+    background: #fbfcfe;
+    font-weight: 700;
+  }
+
+  .appendix {
+    margin-top: 16px;
+    background: var(--tint-2);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px 20px;
+  }
+
+  .appendix h2 {
+    margin-bottom: 10px;
+    font-size: 17px;
+  }
+
+  .appendix p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .appendix p + p { margin-top: 8px; }
+
+  @media (max-width: 860px) {
+    body { padding: 18px 12px 40px; font-size: 15px; }
+    .hero, section, .sidebar .panel, .appendix { padding: 16px 16px 18px; }
+    .lead { font-size: 18px; }
+    .stats { grid-template-columns: 1fr; }
+    .layout { grid-template-columns: 1fr; }
+    table { font-size: 13.5px; }
+    th, td { padding: 8px 9px; }
+    thead th { font-size: 13.5px; }
+    tbody th { width: 32%; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="kicker">주제 페이지 · GeekNews 아침 다이제스트</p>
+    <p class="lead">GeekNews 공식 피드를 매일 아침 가져오면 상위 5~7개 기사 요약과 링크/이유가 나온다.</p>
+    <div class="stats">
+      <div class="stat"><p class="line"><span class="idx">1</span><span class="n">5~7개</span></p><span class="t">요약할 기사 수</span></div>
+      <div class="stat"><p class="line"><span class="idx">2</span><span class="n">하루 1회</span></p><span class="t">발송 주기</span></div>
+      <div class="stat"><p class="line"><span class="idx">3</span><span class="n">1~2문장</span></p><span class="t">요약 길이</span></div>
+    </div>
+  </header>
+
+  <hr class="rule">
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div class="panel">
+        <h2>흐름</h2>
+        <svg class="flow" viewBox="0 0 300 224" role="img" aria-label="피드 수집, 상위 5~7개 선별, 요약, 협업 도구 전달 순의 흐름">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 0 L10 5 L0 10 Z" fill="#8a94a6"></path>
+            </marker>
+          </defs>
+          <rect class="box" x="4" y="4" width="292" height="40" rx="8"></rect>
+          <text class="lbl" x="16" y="24">피드 수집</text>
+          <text class="lbl-sub" x="16" y="38">GeekNews 공식 RSS</text>
+          <line x1="150" y1="44" x2="150" y2="60" stroke="#8a94a6" stroke-width="1.5" marker-end="url(#arrow)"></line>
+          <rect class="box hl" x="4" y="60" width="292" height="40" rx="8"></rect>
+          <text class="lbl" x="16" y="80">상위 5~7개 선별</text>
+          <text class="lbl-sub" x="16" y="94">기본 설정값</text>
+          <line x1="150" y1="100" x2="150" y2="116" stroke="#8a94a6" stroke-width="1.5" marker-end="url(#arrow)"></line>
+          <rect class="box" x="4" y="116" width="292" height="40" rx="8"></rect>
+          <text class="lbl" x="16" y="136">요약</text>
+          <text class="lbl-sub" x="16" y="150">기사별 1~2문장</text>
+          <line x1="150" y1="156" x2="150" y2="172" stroke="#8a94a6" stroke-width="1.5" marker-end="url(#arrow)"></line>
+          <rect class="box" x="4" y="172" width="292" height="40" rx="8"></rect>
+          <text class="lbl" x="16" y="192">협업 도구 전달</text>
+          <text class="lbl-sub" x="16" y="206">하루 1회</text>
+        </svg>
+      </div>
+    </aside>
+
+    <main>
+
+      <section>
+        <h2><span class="num">1</span>사용자</h2>
+        <p>GeekNews를 매일 아침 확인하려는 개발자·기술 학습자예요. 시간이 없어도 주요 기술·AI·스타트업 소식을 빠르게 파악하려는 사람이에요.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">2</span>목적</h2>
+        <p>GeekNews의 최신 주요 글을 매일 아침 골라 요약해, 읽는 시간을 줄이고 중요한 변화와 맥락을 빨리 파악하도록 돕는 것이 목적이에요.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">3</span>입력</h2>
+        <table>
+          <caption>입력 항목과 값</caption>
+          <thead>
+            <tr><th scope="col">항목</th><th scope="col">내용</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">무엇이</th><td>GeekNews 공식 RSS/피드에서 올라오는 기사 목록과 요약에 필요한 정보예요.</td></tr>
+            <tr><th scope="row">어디서</th><td>GeekNews 공식 RSS(FeedBurner)예요. 피드 주소는 https://feeds.feedburner.com/geeknews-feed이고, 채널은 4번의 협업 도구를 사용해요.</td></tr>
+            <tr><th scope="row">어떤 형식으로</th><td>RSS/피드 형식의 구조화 데이터와 아침 시점의 현재 시각이에요.</td></tr>
+            <tr><th scope="row">설정값</th><td>기사 수는 기본 5~7개, 언어는 한국어이고, 필요하면 관심 카테고리와 제외 키워드를 받아요.</td></tr>
+            <tr><th scope="row">처리 방식</th><td>피드 접근과 요약 방식이에요.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2><span class="num">4</span>출력</h2>
+        <table>
+          <caption>출력 항목과 형식</caption>
+          <thead>
+            <tr><th scope="col">항목</th><th scope="col">내용</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">무엇을</th><td>제목, 링크, 기사별 한 줄 요약, 왜 중요한지, 필요하면 “오늘의 3가지”와 “더 보기”, 출처와 한계를 담아요.</td></tr>
+            <tr><th scope="row">어떤 형식으로</th><td>협업 도구(예: Slack/잔디 등)에 보낼 하루 1회 메시지나 문서 형식이에요.</td></tr>
+            <tr><th scope="row">누구에게</th><td>GeekNews를 매일 아침 확인하려는 1번의 사용자(개발자/기술 학습자)예요.</td></tr>
+            <tr><th scope="row">링크</th><td>실제 다이제스트에서 피드를 수집한 뒤 기사별 링크를 포함해요. 주제 페이지에는 링크를 넣지 않아요.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2><span class="num">5</span>제약조건</h2>
+        <ul>
+          <li>공식 피드와 접근 방식을 우선하고, 약관과 robots/rate limit을 지켜요.</li>
+          <li>추측하지 않고 제공된 내용만 사용해요.</li>
+          <li>중복 기사를 제거해요.</li>
+          <li>요약은 1~2문장으로 쓰고 링크를 포함해요.</li>
+          <li>실패하면 재시도와 대체 안내를 제공해요.</li>
+          <li>기사 전문을 무단으로 재배포하지 않아요.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">6</span>성공 기준</h2>
+        <p>상위 5~7개 기사가 반영되고, 링크/요약/왜 중요한지/출처/한계가 표시되며, 실패 시 대체 안내가 나와야 해요.</p>
+        <table>
+          <caption>성공 기준 측정표 (지표 / 지금 값 / 목표 값 / 재는 방법)</caption>
+          <thead>
+            <tr>
+              <th scope="col">지표</th>
+              <th scope="col">지금 값</th>
+              <th scope="col">목표 값</th>
+              <th scope="col">재는 방법</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">다기사 커버리지</th>
+              <td>6개 중 6개</td>
+              <td>RSS에서 가져온 상위 5~7개 중 5개 이상 요약에 반영</td>
+              <td>피드 수집 기사 수와 요약에 반영된 기사 수를 비교</td>
+            </tr>
+            <tr>
+              <th scope="row">요약 충실도</th>
+              <td>4건 중 4건 (AI 판정)</td>
+              <td>요약 4개 중 3개 이상이 원문의 핵심 내용을 포함</td>
+              <td>요약문과 원문 핵심 내용을 대조해 포함 여부 확인</td>
+            </tr>
+            <tr>
+              <th scope="row">링크/출처 표시</th>
+              <td>100%</td>
+              <td>요약 항목 수 대비 링크/출처 표시 100%</td>
+              <td>다이제스트 항목과 링크/출처 표시 수를 비교</td>
+            </tr>
+            <tr>
+              <th scope="row">실패 처리</th>
+              <td>시험 3건 중 3건</td>
+              <td>수집 실패 시 대체 안내 100% 표시</td>
+              <td>실패 URL/샘플 시나리오에서 대체 안내 표시 확인</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2><span class="num">7</span>제외 범위</h2>
+        <ul>
+          <li>댓글·실시간 반응 분석</li>
+          <li>기사 전문 무단 재배포</li>
+          <li>추측·검증 없는 요약</li>
+          <li>무관한 일반 조언</li>
+          <li>하루 여러 번 중복 발송</li>
+          <li>피드 접근 실패 시 무단 스크래핑</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <section class="appendix">
+    <h2>별첨</h2>
+    <p>기술·AI·스타트업 소식을 매일 아침 빠르게 파악하기 위한 일일 다이제스트 주제예요.</p>
+    <p>draft.md를 기준으로 작성한 주제 페이지예요. draft.md에 없는 항목이나 값은 미측정으로 표시했고, 외부 라이브러리나 외부 CSS/JS/폰트/이미지/링크는 쓰지 않았어요.</p>
+  </section>
+
+</div>
+</body>
+</html>

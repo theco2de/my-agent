@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeekNews 아침 다이제스트 현황판</title>
+<style>
+  :root {
+    --bg: #eef1f6;
+    --card: #ffffff;
+    --ink: #1b2430;
+    --muted: #5b6779;
+    --line: #d7dce4;
+    --accent: #1d5fc4;
+    --tint: #eef1f6;
+    --tint-2: #f7f9fc;
+    --done: #2e7d32;
+    --pending: #b8860b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    word-break: keep-all;
+  }
+  .wrap { max-width: 1000px; margin: 0 auto; }
+  header.hero {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 6px solid var(--accent);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 20px;
+  }
+  .task-line {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px 20px;
+    margin-bottom: 16px;
+  }
+  section:last-child { margin-bottom: 0; }
+  h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 14px;
+    font-size: 18px;
+    line-height: 1.4;
+  }
+  h2 .num {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--tint);
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 700;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 14.5px;
+  }
+  caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 13px;
+    color: var(--muted);
+    padding-bottom: 8px;
+  }
+  th, td {
+    border: 1px solid var(--line);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  thead th {
+    background: var(--tint-2);
+    color: #33405a;
+    font-size: 14px;
+  }
+  tbody th {
+    width: 20%;
+    background: #fbfcfe;
+    font-weight: 700;
+  }
+  .score {
+    color: var(--muted);
+    font-weight: 700;
+    text-align: center;
+  }
+  .status-done {
+    color: var(--done);
+    font-weight: 700;
+  }
+  .status-pending {
+    color: var(--pending);
+    font-weight: 700;
+  }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin: 0 0 6px; }
+  li:last-child { margin-bottom: 0; }
+  .links { margin-top: 12px; }
+  .links a {
+    display: inline-block;
+    margin-right: 16px;
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 14.5px;
+  }
+  .links a:hover { text-decoration: underline; }
+  @media (max-width: 680px) {
+    body { padding: 16px 12px 32px; font-size: 15px; }
+    section { padding: 14px 14px 16px; }
+    h2 { font-size: 16px; }
+    table { font-size: 13.5px; }
+    th, td { padding: 8px 9px; }
+    thead th { font-size: 13px; }
+    tbody th { width: 26%; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="task-line">GeekNews 아침 다이제스트 — 담당: 문서 담당</p>
+    <p style="margin:6px 0 0;">갱신: 2026-12-28 (Day 5)</p>
+  </header>
+
+  <section>
+    <h2><span class="num">1</span>과제</h2>
+    <p style="margin:0;">GeekNews 공식 피드 최신 20건에서 이미 보낸 글, 광고, 같은 사건을 빼고 최대 6건을 골라 요약해 Slack으로 보낸다. 👍·👎 반응을 다음 선별에 반영하고, 카테고리와 함께 기록한다. 매일 08:00 자동 발송과 버튼 수동 발송을 지원한다.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span>지금 값과 목표</h2>
+    <table>
+      <caption>성공 기준 측정표 (지표 · 지금 값 · 목표 값 · 재는 방법 · 점수)</caption>
+      <thead>
+        <tr>
+          <th scope="col">지표</th>
+          <th scope="col">지금 값</th>
+          <th scope="col">목표 값</th>
+          <th scope="col">재는 방법</th>
+          <th scope="col">점수</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">다기사 커버리지</th>
+          <td>6개 중 6개 요약 (12/24 실행)</td>
+          <td>RSS에서 가져온 상위 5~7개 중 5개 이상 요약에 반영</td>
+          <td>피드 수집 기사 수와 요약에 반영된 기사 수를 비교</td>
+          <td class="score">6/6 달성</td>
+        </tr>
+        <tr>
+          <th scope="row">요약 충실도</th>
+          <td>평범한 기사 4건 중 4건 핵심 포함 (AI 판정)</td>
+          <td>요약 4개 중 3개 이상이 원문의 핵심 내용을 포함</td>
+          <td>요약문과 원문 핵심 내용을 대조해 포함 여부 확인</td>
+          <td class="score">1차 5/10<br>2차 8/10</td>
+        </tr>
+        <tr>
+          <th scope="row">링크/출처 표시</th>
+          <td>요약 6건 모두 기사 링크 표시 (100%)</td>
+          <td>요약 항목 수 대비 링크/출처 표시 100%</td>
+          <td>다이제스트 항목과 링크/출처 표시 수를 비교</td>
+          <td class="score">6/6 달성</td>
+        </tr>
+        <tr>
+          <th scope="row">실패 처리</th>
+          <td>접속 거부·깨진 응답·빈 피드 3건 모두 대체 안내 생성 (100%)</td>
+          <td>수집 실패 시 대체 안내 100% 표시</td>
+          <td>실패 URL/샘플 시나리오에서 대체 안내 표시 확인</td>
+          <td class="score">3/3 달성</td>
+        </tr>
+      </tbody>
+    </table>
+    <table>
+      <caption>추가 확인 (AI 판정, 스크립트 실행)</caption>
+      <thead><tr><th scope="col">항목</th><th scope="col">1차</th><th scope="col">2차</th><th scope="col">고친 것</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">요약 테스트 10건</th><td>5/10</td><td>8/10</td><td>빈 본문·광고·링크만 있는 입력 규칙 추가</td></tr>
+        <tr><th scope="row">요약 근거 충실 20건 (AI 판정, 이전 → 스킬 적용)</th><td>17/20</td><td>20/20</td><td>요약·확인 지시문을 스킬로 분리</td></tr>
+        <tr><th scope="row">거짓 문장 검출 20건</th><td>-</td><td>20/20</td><td>근거 확인 단계 추가 (정상 요약 1건 오지적)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+
+  <section>
+    <h2><span class="num">3</span>로드맵 (Day 2~6)</h2>
+    <table>
+      <caption>일정별 목표와 확인할 것</caption>
+      <thead><tr><th scope="col">Day</th><th scope="col">목표</th><th scope="col">확인할 것</th><th scope="col">상태</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Day 2</th><td>주제와 에이전트 팀 확정</td><td>topic.html, agents-plan.md</td><td class="status-done">완료</td></tr>
+        <tr><th scope="row">Day 3</th><td>검수 단위로 나눠 맡기기</td><td>역할·규칙, 스킬</td><td class="status-done">완료</td></tr>
+        <tr><th scope="row">Day 4</th><td>채점하고 고치기</td><td>eval/ 테스트 10건, 2차 점수</td><td class="status-done">완료</td></tr>
+        <tr><th scope="row">Day 5</th><td>GitHub에 올리고 발표 준비</td><td>저장소, 공개 주소, 발표 화면 2장, 녹화</td><td class="status-done">완료</td></tr>
+        <tr><th scope="row">Day 6</th><td>발표</td><td>새 입력으로 실행 시연</td><td class="status-pending">예정</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span>막힌 것과 도움이 필요한 것</h2>
+    <ul>
+      <li>없음 — 오늘 막힘 없음</li>
+      <li>한계: RSS 소개글만 읽고 요약, 컴퓨터가 꺼지면 자동 발송 안 됨, 평가 기준은 사람 검토 전</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span>결과물 링크</h2>
+    <div class="links">
+      <a href="https://github.com/theco2de/my-agent">저장소</a>
+      <a href="https://theco2de.github.io/my-agent/">공개 주소</a>
+      <a href="app/">결과 화면</a>
+      <a href="talk/intro.html">발표: 과제 소개</a>
+      <a href="talk/roadmap.html">발표: 로드맵</a>
+      <a href="eval/score.html">채점표</a>
+      <a href="topic.html">주제 페이지</a>
+      <a href="agents-plan.md">계획</a>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

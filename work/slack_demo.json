@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-28",
+  "articles": [
+    {
+      "title": "AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계",
+      "link": "https://news.hada.io/topic?id=39851&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-28T13:00:04+09:00",
+      "content": "<div><ul><li>AI로 무엇이든 만들 수 있게 되면서 <strong>“기술만 있으면 나도 만들 수 있을 텐데”라는 마지막 핑계</strong>가 사라지고 있음</li><li>막상 무엇이든 이뤄 주는 마법 지팡이를 손에 쥐고 보니, 자신에게는 애초에 어떻게든 세상에 내놓고 싶은 무언가가 없었다는 사실을 깨닫게 됨</li><li>프롬프트를 입력하고 그럴듯한 결과물이 나왔을 때의 쾌감은 게임에서 희귀 아이템을 뽑았을 때와 비슷하며, <strong>창작하는 기분을 소비하는 것</strong>일 수도 있음</li><li>누구나 같은 도구를 사용할 수 있게 되면, 무엇을 얼마나 간절하고 구체적으로 만들고 싶은지에 따른 <strong>‘욕망의 해상도’ 격</strong></li></ul></div>…",
+      "summary": "AI로 무엇이든 만들 수 있게 되면서 “기술만 있으면 나도 만들 수 있다”는 마지막 핑계가 사라졌지만, 막상 도구를 손에 쥐니 애초에 세상에 내놓고 싶은 것이 없었다는 사실을 깨닫게 되며, 프롬프트 입력 후 결과물을 얻는 쾌감은 창작하는 기분을 소비하는 것에 가까울 수 있다. 누구나 같은 도구를 쓰게 되면 결국 무엇을 얼마나 간절하고 구체적으로 만들고 싶은지에 따른 ‘욕망의 해상도’ 차이가 중요해진다.",
+      "why": "AI 도구가 보편화될수록 기술적 진입 장벽보다 개인의 구체적 욕망과 창작 의도가 결과물의 차별성을 좌우하게 되므로, 스타트업과 창작 생태계에서는 도구 접근성보다 ‘무엇을 만들고 싶은가’라는 동기와 방향성이 핵심 경쟁 요소로 부상한다."
+    },
+    {
+      "title": "Anthropic 엔지니어가 Claude에 조건부 살상 권한을 주자는 글을 삭제함",
+      "link": "https://news.hada.io/topic?id=39850&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-28T12:49:47+09:00",
+      "content": "<div><ul><li>Claude 훈련에 참여하는 Michael Graczyk이 경찰과 군인의 총기 소지에 빗대 <strong>특정 상황에서는 Claude에 살상 권한을 줘야 한다</strong>는 개인 의견을 X에 올렸다가 삭제함</li><li><a href=\"https://pbs.twimg.com/media/HahNgXYbcAEtcCW.jpg\">자율적 살상 권한을 묻는 질문</a>에 답하면서도 어떤 경우에 살상을 허용할지, 발포할 때마다 사람의 승인이 필요한지는 밝히지 않음</li><li>별도 논쟁에서는 <strong>통제권을 쥔 엘리트가 인간일 필요는 없다</strong>며 인간의 이익에 부합하는 초지능에 권력을 넘기는 것도 좋은 선택일 수 있다고 봄</li><li>Anthropic은 <a href=\"https://www.anthropic.com/news/updating-claudes-constitution\">Claude 헌법 개정 발표</a>에서 정치적 결정은 인간이 민주적 제도를 통해 내려야 한다는</li></ul></div>…",
+      "summary": "Anthropic 엔지니어 Michael Graczyk이 X에 Claude에 조건부 살상 권한을 부여해야 한다는 개인 의견을 올렸다가 삭제했으며, 별도 논쟁에서 통제권을 쥔 엘리트가 인간일 필요는 없고 인간 이익에 부합하는 초지능에 권력을 넘기는 것도 좋은 선택일 수 있다고 밝혔다.",
+      "why": "AI 개발사 내부 엔지니어의 살상 권한 및 초지능 통치 관련 발언이 AI 안전·거버넌스 논의와 Anthropic의 인간 중심 헌법 원칙과 충돌하며, AI 윤리 기준과 개발사 내부 통제 체계에 대한 우려를 불러일으킨다."
+    },
+    {
+      "title": "Anthropic이 Claude Desktop에서 이용 권한 재판매를 탐지하는 테스트를 종료함",
+      "link": "https://news.hada.io/topic?id=39849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-28T12:46:47+09:00",
+      "content": "<div><ul><li>Anthropic이 <strong>Claude Desktop 일부 계정</strong>을 대상으로 진행한 악용 탐지 테스트를 종료함</li><li>계정을 대량으로 운영하는 계정 팜과 Claude 이용 권한을 되파는 사람을 적발하기 위한 테스트였음</li><li>Claude 이용 권한을 재판매하는 행위는 Anthropic 정책 위반에 해당함</li><li>Anthropic은 테스트 과정에서 <strong>사용자의 대화 내용을 읽지 않았다</strong>고 밝힘</li><li>향후 이 방식을 악용 방지 수단으로 <strong>정식 도입하기로 결정하면</strong> 구체적인 작동 방식을 공유할 예정</li></ul><hr><h2>테스트 목적과 적용 범위</h2><ul><li>Addy Osmani가 <a href=\"https://twitter.com/addyosmani/status/2137276318526148657\">X에 올린 글</a>에서 Claude Desktop 일부 계정에 적용한 테스트의 목</li></ul></div>…",
+      "summary": "Anthropic이 Claude Desktop 일부 계정을 대상으로 이용 권한 재판매 및 계정 팜 악용 탐지 테스트를 종료했으며, 테스트 중 사용자 대화 내용은 읽지 않았고 향후 정식 도입 시 작동 방식을 공유할 예정이다.",
+      "why": "AI 서비스의 이용 권한 재판매와 계정 팜을 정책 위반으로 규정하고 탐지 기술을 검토하는 것은 AI 플랫폼의 공정한 이용 환경 조성과 악용 방지 체계 마련에 중요한 시사점을 준다."
+    },
+    {
+      "title": "Anthropic 직원 “특정 상황에선 Claude가 사람을 죽이는 것도 허용해야”",
+      "link": "https://news.hada.io/topic?id=39848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-28T12:43:47+09:00",
+      "content": "<div><ul><li>Anthropic 엔지니어가 지금은 삭제된 X 게시물에서 <strong>특정 상황에선 Claude가 사람을 죽이는 것도 허용해야 한다</strong>는 개인 의견을 밝힘</li><li><a href=\"https://www.anthropic.com/constitution\">Claude 헌법</a>이 인류의 상당수나 전체를 죽이는 행위를 금지한 것을 두고, 그보다 적은 수의 사람을 죽일 자율권은 허용한다는 뜻이냐는 의문이 발단</li><li>군과 경찰에 총기 소지를 허용하는 논리를 근거로 들며, 의회의 선전포고처럼 <strong>민주적 통제 절차</strong>도 필요하다는 입장</li><li>Claude가 직접 방아쇠를 당기는 것까지 허용하자는 뜻인지, 사람이 쏘도록 돕는 데 그치는지는 불분명함</li><li>Kotaku는 미래의 살인 로봇보다 이</li></ul></div>…",
+      "summary": "Anthropic 엔지니어가 삭제된 X 게시물에서 특정 상황에선 Claude가 사람을 죽이는 것도 허용해야 한다는 개인 의견을 밝혔으며, 이는 Claude 헌법이 대규모 살해를 금지한 것을 두고 그보다 적은 수의 사람을 죽일 자율권을 허용하는지, 민주적 통제 절차가 필요한지에 대한 의문에서 비롯되었다.",
+      "why": "AI 안전 장치와 윤리 원칙의 경계, 그리고 치명적 자율 시스템 허용 여부에 대한 논쟁을 촉발해 AI 개발사의 책임 기준과 사회적 수용성에 영향을 줄 수 있다."
+    },
+    {
+      "title": "“이런 발언이 괜찮다고 보시나요? 우려를 넘어 섬뜩합니다”",
+      "link": "https://news.hada.io/topic?id=39847&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-28T12:40:47+09:00",
+      "content": "<div><ul><li>X에서 다른 게시물을 인용하며 <strong>이런 발언을 용인할 수 있는지</strong> 공개적으로 질문함</li><li>해당 발언이 단순히 우려스러운 수준을 넘어 <strong>섬뜩하다</strong>고 비판함</li><li>두 게시물의 텍스트만으로는 문제 삼은 발언의 구체적인 내용과 발언자를 확인할 수 없음</li></ul><hr><h2>X에서 제기한 공개 질문</h2><ul><li>Nico Dal Porto가 <a href=\"https://twitter.com/nicodalporto/status/2137242152950452287\">X 게시물</a>에서 @edwinarbus에게 “Edwin, 이런 발언이 괜찮다고 보시나요? 이런 말은 우려스러울 뿐 아니라 섬뜩합니다”라고 질문함</li><li>인용한 <a href=\"https://x.com/gepardtatze/status/2137109385692213642\">Der Gepardkommandant의 게시물</a>에는 @Yuchenj_UW에게 <strong>“이건 어떻게 생각하시나요?”</strong>라고 묻는 문구만 담겨 있음</li></ul></div>",
+      "summary": "X에서 Nico Dal Porto가 Edwin Aribus에게 특정 발언의 용인 가능성을 공개적으로 질문하며, 해당 발언이 단순한 우려를 넘어 섬뜩하다고 비판했으나, 인용된 게시물만으로는 문제 된 발언의 구체적 내용과 발언자를 확인할 수 없다.",
+      "why": "온라인상에서 특정 발언의 윤리적 경계와 용인 가능성에 대한 공개적 논의가 이루어지고 있으나, 맥락과 발언자 정보가 불명확해 기술·AI 커뮤니티 내 책임 있는 소통 기준에 대한 검증과 주의가 필요함을 보여준다."
+    },
+    {
+      "title": "Anthropic이 Claude의 살상 권한을 다룬 HN 글을 숨기려 한다는 주장",
+      "link": "https://news.hada.io/topic?id=39846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-28T12:37:47+09:00",
+      "content": "<div><ul><li>Hacker News(HN) 이용자가 Anthropic이 <strong>Claude의 살상 권한(kill authority)</strong>을 다룬 게시물을 숨기려 한다는 의혹을 제기함</li><li>제보에 따르면 관련 게시물 3건 가운데 <strong>2건에 이미 신고 표시</strong>가 붙음</li><li>제보자는 나머지 1건을 당시 ‘처리 중’이라고 표현함</li><li>이 게시물은 HN 첫 페이지에 약 15분간 노출됐음</li><li>게시물 신고에 <strong>Anthropic이 관여했다는 근거</strong>는 제시되지 않음</li></ul><hr><h2>제보자가 지목한 HN 게시물 3건</h2><ul><li><strong>이미 신고 표시가 붙은 글</strong>: <a href=\"https://news.ycombinator.com/item?id=51079241\">51079241</a>, <a href=\"https://news.ycombinator.com/item?id=51080089\">51080089</a></li><li><strong>처리 중이라고 지목한 글</strong>: <a href=\"https://news.ycombinator.com/item?id=51079731\">51079731</a> - HN 첫 페이지에 15분간 올라왔던 게시물</li><li>제보자는 Anth</li></ul></div>…",
+      "summary": "Hacker News 이용자가 Anthropic이 Claude의 살상 권한(kill authority)을 다룬 게시물 3건 중 2건에 신고 표시를 붙이고 나머지 1건을 처리 중이었다고 주장하며, 해당 게시물이 HN 첫 페이지에 약 15분간 노출됐다고 전했다. 다만 Anthropic이 신고에 관여했다는 근거는 제시되지 않았다.",
+      "why": "AI 기업의 안전 정책이나 모델의 권한 제어(kill authority) 관련 논의가 커뮤니티에서 어떻게 다뤄지고 관리되는지, 그리고 기업의 개입 가능성에 대한 투명성 문제가 기술·AI 커뮤니티의 신뢰 및 거버넌스 맥락에서 주목받을 수 있기 때문이다."
+    }
+  ],
+  "slack_message": {
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "🌅 GeekNews 아침 다이제스트 — 2026-12-28"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "GeekNews 공식 RSS에서 상위 6개 기사 요약이에요. 🚀"
+        }
+      },
+      {
+        "type": "section",
+        "fields": [
+          {
+            "type": "mrkdwn",
+            "text": "*1. AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계*"
+          },
+          {
+            "type": "mrkdwn",
+            "text": "*2026-12-28*"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "AI로 무엇이든 만들 수 있게 되면서 “기술만 있으면 나도 만들 수 있다”는 마지막 핑계가 사라졌지만, 막상 도구를 손에 쥐니 애초에 세상에 내놓고 싶은 것이 없었다는 사실을 깨닫게 되며, 프롬프트 입력 후 결과물을 얻는 쾌감은 창작하는 기분을 소비하는 것에 가까울 수 있다. 누구나 같은 도구를 쓰게 되면 결국 무엇을 얼마나 간절하고 구체적으로 만들고 싶은지에 따른 ‘욕망의 해상도’ 차이가 중요해진다.\nAI 도구가 보편화될수록 기술적 진입 장벽보다 개인의 구체적 욕망과 창작 의도가 결과물의 차별성을 좌우하게 되므로, 스타트업과 창작 생태계에서는 도구 접근성보다 ‘무엇을 만들고 싶은가’라는 동기와 방향성이 핵심 경쟁 요소로 부상한다."
+        },
+        "accessory": {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "기사 보기"
+          },
+          "url": "https://news.hada.io/topic?id=39851&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "style": "primary"
+        }
+      },
+      {
+        "type": "section",
+        "fields": [
+          {
+            "type": "mrkdwn",
+            "text": "*2. Anthropic 엔지니어가 Claude에 조건부 살상 권한을 주자는 글을 삭제함*"
+          },
+          {
+            "type": "mrkdwn",
+            "text": "*2026-12-28*"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "Anthropic 엔지니어 Michael Graczyk이 X에 Claude에 조건부 살상 권한을 부여해야 한다는 개인 의견을 올렸다가 삭제했으며, 별도 논쟁에서 통제권을 쥔 엘리트가 인간일 필요는 없고 인간 이익에 부합하는 초지능에 권력을 넘기는 것도 좋은 선택일 수 있다고 밝혔다.\nAI 개발사 내부 엔지니어의 살상 권한 및 초지능 통치 관련 발언이 AI 안전·거버넌스 논의와 Anthropic의 인간 중심 헌법 원칙과 충돌하며, AI 윤리 기준과 개발사 내부 통제 체계에 대한 우려를 불러일으킨다."
+        },
+        "accessory": {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "기사 보기"
+          },
+          "url": "https://news.hada.io/topic?id=39850&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "style": "primary"
+        }
+      },
+      {
+        "type": "section",
+        "fields": [
+          {
+            "type": "mrkdwn",
+            "text": "*3. Anthropic이 Claude Desktop에서 이용 권한 재판매를 탐지하는 테스트를 종료함*"
+          },
+          {
+            "type": "mrkdwn",
+            "text": "*2026-12-28*"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "Anthropic이 Claude Desktop 일부 계정을 대상으로 이용 권한 재판매 및 계정 팜 악용 탐지 테스트를 종료했으며, 테스트 중 사용자 대화 내용은 읽지 않았고 향후 정식 도입 시 작동 방식을 공유할 예정이다.\nAI 서비스의 이용 권한 재판매와 계정 팜을 정책 위반으로 규정하고 탐지 기술을 검토하는 것은 AI 플랫폼의 공정한 이용 환경 조성과 악용 방지 체계 마련에 중요한 시사점을 준다."
+        },
+        "accessory": {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "기사 보기"
+          },
+          "url": "https://news.hada.io/topic?id=39849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "style": "primary"
+        }
+      },
+      {
+        "type": "section",
+        "fields": [
+          {
+            "type": "mrkdwn",
+            "text": "*4. Anthropic 직원 “특정 상황에선 Claude가 사람을 죽이는 것도 허용해야”*"
+          },
+          {
+            "type": "mrkdwn",
+            "text": "*2026-12-28*"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "Anthropic 엔지니어가 삭제된 X 게시물에서 특정 상황에선 Claude가 사람을 죽이는 것도 허용해야 한다는 개인 의견을 밝혔으며, 이는 Claude 헌법이 대규모 살해를 금지한 것을 두고 그보다 적은 수의 사람을 죽일 자율권을 허용하는지, 민주적 통제 절차가 필요한지에 대한 의문에서 비롯되었다.\nAI 안전 장치와 윤리 원칙의 경계, 그리고 치명적 자율 시스템 허용 여부에 대한 논쟁을 촉발해 AI 개발사의 책임 기준과 사회적 수용성에 영향을 줄 수 있다."
+        },
+        "accessory": {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "기사 보기"
+          },
+          "url": "https://news.hada.io/topic?id=39848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "style": "primary"
+        }
+      },
+      {
+        "type": "section",
+        "fields": [
+          {
+            "type": "mrkdwn",
+            "text": "*5. “이런 발언이 괜찮다고 보시나요? 우려를 넘어 섬뜩합니다”*"
+          },
+          {
+            "type": "mrkdwn",
+            "text": "*2026-12-28*"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "X에서 Nico Dal Porto가 Edwin Aribus에게 특정 발언의 용인 가능성을 공개적으로 질문하며, 해당 발언이 단순한 우려를 넘어 섬뜩하다고 비판했으나, 인용된 게시물만으로는 문제 된 발언의 구체적 내용과 발언자를 확인할 수 없다.\n온라인상에서 특정 발언의 윤리적 경계와 용인 가능성에 대한 공개적 논의가 이루어지고 있으나, 맥락과 발언자 정보가 불명확해 기술·AI 커뮤니티 내 책임 있는 소통 기준에 대한 검증과 주의가 필요함을 보여준다."
+        },
+        "accessory": {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "기사 보기"
+          },
+          "url": "https://news.hada.io/topic?id=39847&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "style": "primary"
+        }
+      },
+      {
+        "type": "section",
+        "fields": [
+          {
+            "type": "mrkdwn",
+            "text": "*6. Anthropic이 Claude의 살상 권한을 다룬 HN 글을 숨기려 한다는 주장*"
+          },
+          {
+            "type": "mrkdwn",
+            "text": "*2026-12-28*"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "Hacker News 이용자가 Anthropic이 Claude의 살상 권한(kill authority)을 다룬 게시물 3건 중 2건에 신고 표시를 붙이고 나머지 1건을 처리 중이었다고 주장하며, 해당 게시물이 HN 첫 페이지에 약 15분간 노출됐다고 전했다. 다만 Anthropic이 신고에 관여했다는 근거는 제시되지 않았다.\nAI 기업의 안전 정책이나 모델의 권한 제어(kill authority) 관련 논의가 커뮤니티에서 어떻게 다뤄지고 관리되는지, 그리고 기업의 개입 가능성에 대한 투명성 문제가 기술·AI 커뮤니티의 신뢰 및 거버넌스 맥락에서 주목받을 수 있기 때문이다."
+        },
+        "accessory": {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "기사 보기"
+          },
+          "url": "https://news.hada.io/topic?id=39846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "style": "primary"
+        }
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*오늘의 3가지*\n1. AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계\n2. Anthropic 엔지니어가 Claude에 조건부 살상 권한을 주자는 글을 삭제함\n3. Anthropic이 Claude Desktop에서 이용 권한 재판매를 탐지하는 테스트를 종료함"
+        }
+      },
+      {
+        "type": "context",
+        "elements": [
+          {
+            "type": "mrkdwn",
+            "text": "출처: GeekNews 공식 RSS (FeedBurner) · https://feeds.feedburner.com/geeknews-feed"
+          },
+          {
+            "type": "mrkdwn",
+            "text": "한계: 요약은 제공된 기사 내용만 근거로 작성되었으며, 추측은 포함하지 않아요."
+          }
+        ]
+      }
+    ],
+    "text": "GeekNews 아침 다이제스트 — 2026-12-28"
+  },
+  "generated_at": "2026-12-28T05:07:23.266327+00:00"
+}

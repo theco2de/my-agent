@@ -1,0 +1,17 @@
+github-publish/
+hello/github-publish/
+.env
+*.mp4
+*.mov
+.DS_Store
+.solar-work/
+*.log
+*.zip
+hello/
+mail-eval/
+__pycache__/
+work/slack_failure.json
+work/*.db
+eval/mail_*
+market-kurly-search/
+*.gif

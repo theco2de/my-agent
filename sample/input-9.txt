@@ -1,0 +1,2 @@
+Why we moved back from microservices
+After two years, our 6-person team merged 14 services into one monolith. Deploy time fell from 45 to 8 minutes, but we lost independent scaling.
